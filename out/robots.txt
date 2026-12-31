@@ -1,0 +1,4 @@
+User-Agent: *
+Disallow: /api/
+
+Sitemap: https://pradyas-makeover.purposefulcycle32.chatgpt.site/sitemap.xml

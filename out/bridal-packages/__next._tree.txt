@@ -1,0 +1,8 @@
+:HL["/_next/static/chunks/0_3q6tyj5mnrx.css","style"]
+:HL["/_next/static/media/cormorant_garamond_latin_wght_italic-s.p.2032dh-6muz7g.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/cormorant_garamond_latin_wght_normal-s.p.0jvcp-grhfvvq.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/manrope_latin_wght_normal-s.p.3mbsihvb8fg7z.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/images/collection.webp","image"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"bridal-packages","h":64,"c":"$Q2"}]]
+0:{"b":"_Ay1NWk9ySG8uRUNKge_G","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
